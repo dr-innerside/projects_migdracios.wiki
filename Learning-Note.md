@@ -1,6 +1,7 @@
 # 📜 Learning Note
 
-개발하면서 학습한 내용을 정리한 게시물 링크를 확인해주세요
+개발하면서 학습한 내용을 정리한 내용이 담긴 위키입니다.
+자세한 내용은 링크를 확인해주세요
 
 ## Django Rest Framework
 - [DRF 1일차 학습노트](https://github.com/Dr-Innerside/projects_migdracios/wiki/%5BLearning-Note%5D-Django-Rest-Framework-day1)
