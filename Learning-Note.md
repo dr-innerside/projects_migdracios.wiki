@@ -6,3 +6,4 @@
 - [DRF 1일차 학습노트](https://github.com/Dr-Innerside/projects_migdracios/wiki/%5BLearning-Note%5D-Django-Rest-Framework-day1)
 - [DRF 2일차 학습노트](https://github.com/Dr-Innerside/projects_migdracios/wiki/%5BLearning-Note%5D-Django-Rest-Framework-day2)
 - [DRF 3일차 학습노트](https://github.com/Dr-Innerside/projects_migdracios/wiki/%5BLearning-Note%5D-Django-Rest-Framework-day3)
+- [DRF 4일차 학습노트](https://github.com/Dr-Innerside/projects_migdracios/wiki/%5BLearning-Note%5D-Django-Rest-Framework-day4)
